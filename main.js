@@ -1,5 +1,5 @@
 // ===== ТОКЕН GITHUB (не рекомендується жорстко кодувати, але для прикладу залишено) =====
-const GITHUB_TOKEN = process.env.github_token;
+const GITHUB_TOKEN = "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";
 
 // ===== РОБОТА З COOKIE =====
 function setCookie(name, value, days = 365) {
